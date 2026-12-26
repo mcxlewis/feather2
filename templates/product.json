@@ -12,6 +12,10 @@
     "main": {
       "type": "main-product",
       "blocks": {
+        "rating_wmmEBU": {
+          "type": "rating",
+          "settings": {}
+        },
         "vendor": {
           "type": "text",
           "settings": {
@@ -80,6 +84,22 @@
             "page": ""
           }
         },
+        "collapsible_tab_AXfzbK": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Product Specifications",
+            "icon": "check_mark",
+            "content": "",
+            "page": ""
+          }
+        },
+        "text_AKxehH": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.custom.highlighted_review.value }}",
+            "text_style": "uppercase"
+          }
+        },
         "share": {
           "type": "share",
           "settings": {
@@ -88,6 +108,7 @@
         }
       },
       "block_order": [
+        "rating_wmmEBU",
         "vendor",
         "title",
         "price",
@@ -98,6 +119,8 @@
         "collapsible_tab_WPibzL",
         "collapsible_tab_jD8mnP",
         "collapsible_tab_pj9tw4",
+        "collapsible_tab_AXfzbK",
+        "text_AKxehH",
         "share"
       ],
       "settings": {
@@ -133,10 +156,65 @@
         "padding_top": 36,
         "padding_bottom": 28
       }
+    },
+    "multicolumn_bYYzwb": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_NQ6Nyd": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_JejHeM": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_bbLEfb": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_NQ6Nyd",
+        "column_JejHeM",
+        "column_bbLEfb"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Customer Reviews and Testimonials",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "Button label",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
     "main",
-    "related-products"
+    "related-products",
+    "multicolumn_bYYzwb"
   ]
 }
