@@ -31,6 +31,14 @@
           "type": "price",
           "settings": {}
         },
+        "text_AKxehH": {
+          "type": "text",
+          "name": "Highlighted Review",
+          "settings": {
+            "text": "{{ product.metafields.custom.highlighted_review.value }}",
+            "text_style": "uppercase"
+          }
+        },
         "variant_picker": {
           "type": "variant_picker",
           "settings": {
@@ -94,14 +102,6 @@
             "page": ""
           }
         },
-        "text_AKxehH": {
-          "type": "text",
-          "name": "Highlighted Review",
-          "settings": {
-            "text": "{{ product.metafields.custom.highlighted_review.value }}",
-            "text_style": "uppercase"
-          }
-        },
         "share": {
           "type": "share",
           "settings": {
@@ -114,6 +114,7 @@
         "vendor",
         "title",
         "price",
+        "text_AKxehH",
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
@@ -122,7 +123,6 @@
         "collapsible_tab_jD8mnP",
         "collapsible_tab_pj9tw4",
         "collapsible_tab_AXfzbK",
-        "text_AKxehH",
         "share"
       ],
       "settings": {
@@ -195,6 +195,7 @@
         "column_JejHeM",
         "column_bbLEfb"
       ],
+      "disabled": true,
       "name": "t:sections.multicolumn.presets.name",
       "settings": {
         "title": "Customer Reviews and Testimonials",
