@@ -86,6 +86,7 @@
         },
         "collapsible_tab_AXfzbK": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Product Specifications",
             "icon": "check_mark",
@@ -95,6 +96,7 @@
         },
         "text_AKxehH": {
           "type": "text",
+          "name": "Highlighted Review",
           "settings": {
             "text": "{{ product.metafields.custom.highlighted_review.value }}",
             "text_style": "uppercase"
