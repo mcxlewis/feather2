@@ -1,0 +1,70 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement-bar-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "Over 50 years delivering high-quality micronutrients for horses, dogs and people.",
+            "link": "shopify://collections/all"
+          }
+        },
+        "announcement_KU66py": {
+          "type": "announcement",
+          "settings": {
+            "text": "Formerly 4source.com, we hope you enjoy our newly designed site!",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement-bar-0",
+        "announcement_KU66py"
+      ],
+      "settings": {
+        "auto_rotate": true,
+        "change_slides_speed": 10,
+        "color_scheme": "scheme-fc096db1-ceb9-497f-b4db-f4d472f38a6b",
+        "show_line_separator": true,
+        "show_social": false,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
+    },
+    "header": {
+      "type": "header",
+      "custom_css": [],
+      "settings": {
+        "logo_position": "top-center",
+        "mobile_logo_position": "center",
+        "menu": "main-menu",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "none",
+        "show_line_separator": true,
+        "color_scheme": "scheme-1bac0bd6-eb7e-4c43-8c84-b83bc066d672",
+        "menu_color_scheme": "",
+        "enable_country_selector": true,
+        "enable_language_selector": false,
+        "margin_bottom": 0,
+        "padding_top": 12,
+        "padding_bottom": 8
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header"
+  ]
+}

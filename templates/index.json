@@ -1,0 +1,706 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_mBqgA9": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_zaQBEc": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "<em>\"A horse's well-being depends on the kindness of its companion.\"</em>",
+            "heading_size": "h1"
+          }
+        },
+        "text_twkrcU": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "Enhance your horse's well-being with holistic regenerative remedies for a vibrant life.",
+            "text_style": "body"
+          }
+        },
+        "buttons_cNGBcm": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "Shop now",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": false,
+            "button_label_2": "Learn more",
+            "button_link_2": "shopify://pages/contact",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_zaQBEc",
+        "text_twkrcU",
+        "buttons_cNGBcm"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/image_15.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-center",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-b254e656-c70d-4761-95e5-62e4c14ae5b4",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "rich_text_kapxtX": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_CDkg4j": {
+          "type": "heading",
+          "settings": {
+            "heading": "<em><strong>\"A horse's well-being depends on the kindness of its companion.\"&nbsp;</strong></em>",
+            "heading_size": "h1"
+          }
+        },
+        "text_7PizGz": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><em>Nurture your horse with SOURCE</em>®<em> micronutrients. The Pioneer since 1975!&nbsp;</em></h2>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_CDkg4j",
+        "text_7PizGz"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1bac0bd6-eb7e-4c43-8c84-b83bc066d672",
+        "full_width": true,
+        "padding_top": 48,
+        "padding_bottom": 24
+      }
+    },
+    "rich_text_EBrBjT": {
+      "type": "rich-text",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1bac0bd6-eb7e-4c43-8c84-b83bc066d672",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "custom_css": [],
+      "settings": {
+        "collection": "for-horses",
+        "products_to_show": 5,
+        "title": "",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "subtitle",
+        "columns_desktop": 5,
+        "enable_desktop_slider": true,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1bac0bd6-eb7e-4c43-8c84-b83bc066d672",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 20,
+        "padding_bottom": 16
+      }
+    },
+    "rich_text_pkX6YH": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_8g6tfM": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Listen to what Paul from Montana says about using SOURCE</strong>® <strong>Nuggets for just 45 days!</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "text_8kwjW9": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p><strong>John Lyons</strong>&nbsp;is an American horse trainer&nbsp;in the field of natural horsemanship. Lyons has been presenting training clinics and horsemanship symposia since 1980, has written several books on horses and horse training, and is the founder of John Lyons'&nbsp;<em>Perfect Horse</em>&nbsp;magazine.</p>"
+          }
+        },
+        "button_E9cQ8i": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_8g6tfM",
+        "text_8kwjW9",
+        "button_E9cQ8i"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1bac0bd6-eb7e-4c43-8c84-b83bc066d672",
+        "full_width": true,
+        "padding_top": 4,
+        "padding_bottom": 24
+      }
+    },
+    "image_with_text_e8r47j": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_EMDdXT": {
+          "type": "caption",
+          "disabled": true,
+          "settings": {
+            "caption": "#HealthyHooves",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_wqqYmp": {
+          "type": "heading",
+          "settings": {
+            "heading": "#HealthyHooves",
+            "heading_size": "h1"
+          }
+        },
+        "text_dzgPUM": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>“Hope you like the results, I sure am happy. Now this same horse has a whole lot better attitude working with me than when she first came to my ranch last Aug, she has been very difficult to work with, makes me wonder if her feet were really sore and it just was hurting her now maybe her feet feel better and she is much more willing to work with me, idonno, but something sure has changed.” </em>-Paul&nbsp;</p>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_tB3AQR": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop SOURCE® Nuggets",
+            "button_link": "shopify://products/source-nugget-skin-coat-hoof-care-horse-supplement",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "caption_EMDdXT",
+        "heading_wqqYmp",
+        "text_dzgPUM",
+        "button_tB3AQR"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/before-after-hooves.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "right",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_w4DFXc": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_KRGrkL": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>We are SOURCE</strong>®.",
+            "heading_size": "h1"
+          }
+        },
+        "buttons_qUFTyT": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Bonnie",
+            "button_link_1": "shopify://pages/operations-manager-bonnie-tobey",
+            "button_style_secondary_1": false,
+            "button_label_2": "Greg",
+            "button_link_2": "shopify://pages/general-manager-greg-tobey",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_KRGrkL",
+        "buttons_qUFTyT"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Bonnie2.png",
+        "image_2": "shopify://shop_images/BonnieGreg.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "small",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "right",
+        "show_text_box": false,
+        "color_scheme": "scheme-1bac0bd6-eb7e-4c43-8c84-b83bc066d672",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "image_with_text_zr9JCa": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_7GBPA8": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>John Lyons</strong>&nbsp;is an American horse trainer&nbsp;in the field of natural horsemanship. Lyons has been presenting training clinics and horsemanship symposia since 1980, has written several books on horses and horse training, and is the founder of John Lyons'&nbsp;<em>Perfect Horse</em>&nbsp;magazine.</p>",
+            "text_style": "subtitle"
+          }
+        },
+        "caption_Yq7y7z": {
+          "type": "caption",
+          "settings": {
+            "caption": "\"I have been feeding [SOURCE®] to my horses for over 15 years. Its the only supplement that I feed to my horses...\" - John Lyons",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "button_w6BFMK": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "text_7GBPA8",
+        "caption_Yq7y7z",
+        "button_w6BFMK"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/john_lyons.jpg",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "video_rcCxeJ": {
+      "type": "video",
+      "settings": {
+        "heading": "<strong>A gallop back in time...</strong>",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://www.youtube.com/watch?v=ZOzNRR5fkzI",
+        "cover_image": "shopify://shop_images/Susan_J_Ryan_Picture.jpg",
+        "description": "Video discussing the benefits of Source horse supplements for optimum horse nutrition.",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 28
+      }
+    },
+    "video_JMbQnX": {
+      "type": "video",
+      "disabled": true,
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://www.youtube.com/watch?v=RoP31sZS7-U&t=109s",
+        "cover_image": "shopify://shop_images/vid2.png",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_DCxWYQ": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_meKCjF": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "text_pN8jgx": {
+          "type": "text",
+          "settings": {
+            "text": "<h1><strong>Look for SOURCE</strong>®<strong> in the largest pet retail chain.</strong></h1>",
+            "text_style": "body"
+          }
+        },
+        "button_K9e3np": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_meKCjF",
+        "text_pN8jgx",
+        "button_K9e3np"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/petsmart_2e599b3b-63b6-4d3a-a96b-4580bfd567a7.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_zGWfbY": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_YMMEed": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "text_gWW6XD": {
+          "type": "text",
+          "settings": {
+            "text": "<h1><strong>We are also sold on the largest pet supply website.</strong></h1>",
+            "text_style": "body"
+          }
+        },
+        "button_jqyLjk": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_YMMEed",
+        "text_gWW6XD",
+        "button_jqyLjk"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "small",
+        "desktop_image_width": "small",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_kHkH6b": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_xKhJqt": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Follow Us!</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "text_YT9gr8": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Check us out on Facebook for upcoming events, specials & customer testimonials.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_KcmKxd": {
+          "type": "button",
+          "settings": {
+            "button_label": "Visit our page",
+            "button_link": "https://www.facebook.com/profile.php?id=61560559223274#",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_xKhJqt",
+        "text_YT9gr8",
+        "button_KcmKxd"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/Facebook400x230.png",
+        "height": "small",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "center",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_9DL7LM": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_NwDPnN": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Talk about your brand",
+            "heading_size": "h1"
+          }
+        },
+        "text_PVx8bB": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><em><strong>“We were impressed by SOURCE’s product quality and purity. We liked the fact that the supplement sold for horses is produced to such tight quality standards that the same meal&nbsp;from the same manufacturing plant can be sold as human supplement as well.”</strong></em></h2><p><em><strong>– Michael Plumb’s Horse Journal</strong></em></p>"
+          }
+        },
+        "button_9incHQ": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_NwDPnN",
+        "text_PVx8bB",
+        "button_9incHQ"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1bac0bd6-eb7e-4c43-8c84-b83bc066d672",
+        "full_width": true,
+        "padding_top": 12,
+        "padding_bottom": 12
+      }
+    },
+    "multicolumn_Tz76Y4": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_mbqWxx": {
+          "type": "column",
+          "settings": {
+            "title": "{{ metaobjects.reviews_and_testimonials_by_customers[\"nuggets-kitk-fl\"].review_title.value }}",
+            "text": "<p></p>{{ metaobjects.reviews_and_testimonials_by_customers[\"nuggets-kitk-fl\"].testimonial | metafield_tag }}<p>-KitK, FL</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_VRDwmC": {
+          "type": "column",
+          "settings": {
+            "title": "{{ metaobjects.reviews_and_testimonials_by_customers.ruralgal.review_title.value }}",
+            "text": "<p></p>{{ metaobjects.reviews_and_testimonials_by_customers.ruralgal.testimonial | metafield_tag }}<p>-ruralgal</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_336NTV": {
+          "type": "column",
+          "settings": {
+            "title": "{{ metaobjects.reviews_and_testimonials_by_customers[\"nugget-m-oh\"].review_title.value }}",
+            "text": "<p></p>{{ metaobjects.reviews_and_testimonials_by_customers[\"nugget-m-oh\"].testimonial | metafield_tag }}<p>-M, OH</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_ntACDd": {
+          "type": "column",
+          "settings": {
+            "title": "{{ metaobjects.reviews_and_testimonials_by_customers[\"hf-peggy\"].review_title.value }}",
+            "text": "{{ metaobjects.reviews_and_testimonials_by_customers[\"hf-peggy\"].testimonial | metafield_tag }}<p>-Peggy, IN</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_mbqWxx",
+        "column_VRDwmC",
+        "column_336NTV",
+        "column_ntACDd"
+      ],
+      "custom_css": [],
+      "name": "Testimonials",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "Read More",
+        "button_link": "https://www.sourcemicronutrients.com/pages/reviews-and-testimonials",
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 8
+      }
+    },
+    "multicolumn_iVBxyF": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_XEHpff": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/petsmart_2e599b3b-63b6-4d3a-a96b-4580bfd567a7.png",
+            "title": "<strong>Look for SOURCE® in the largest pet retail chain.</strong>",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_JhC7Me": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/facebook-1-logo-png-transparent.png",
+            "title": "<strong>Upcoming events, specials, & customer testimonials.</strong>",
+            "text": "",
+            "link_label": "Follow Us",
+            "link": "https://www.facebook.com/profile.php?id=61560559223274#"
+          }
+        },
+        "column_DHteK8": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/chewy-logo.png",
+            "title": "<strong>We are also sold on the largest pet supply website.</strong>",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_XEHpff",
+        "column_JhC7Me",
+        "column_DHteK8"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 16,
+        "padding_bottom": 36
+      }
+    },
+    "173838130844ba4813": {
+      "type": "apps",
+      "blocks": {
+        "common_ninja_all_in_one_suite_app_block_ehJYnn": {
+          "type": "shopify://apps/common-ninja-all-in-one-suite/blocks/app-block/c062b79d-db93-4e96-aa90-38eecd46c8f7",
+          "settings": {
+            "isVisible": true,
+            "appId": "fcedf86a-5e58-4b78-bbc3-68477b74bb0b"
+          }
+        }
+      },
+      "block_order": [
+        "common_ninja_all_in_one_suite_app_block_ehJYnn"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "image_banner_mBqgA9",
+    "rich_text_kapxtX",
+    "rich_text_EBrBjT",
+    "featured_collection",
+    "rich_text_pkX6YH",
+    "image_with_text_e8r47j",
+    "image_banner_w4DFXc",
+    "image_with_text_zr9JCa",
+    "video_rcCxeJ",
+    "video_JMbQnX",
+    "image_with_text_DCxWYQ",
+    "image_with_text_zGWfbY",
+    "image_with_text_kHkH6b",
+    "rich_text_9DL7LM",
+    "multicolumn_Tz76Y4",
+    "multicolumn_iVBxyF",
+    "173838130844ba4813"
+  ]
+}

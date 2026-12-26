@@ -1,0 +1,38 @@
+.staff-img-left p {
+    text-align: right;
+}
+
+.staff-img-left img {
+    margin: 0 1rem 1rem 0;
+    float: inline-start;
+}
+
+.staff-img-right p {
+    text-align: left;
+}
+
+.staff-img p,
+.staff-text {
+    text-align: center;
+}
+
+.staff-img-right img {
+    margin: 0 0 0 1rem;
+    float: inline-end;
+}
+
+.staff-img-left,
+.staff-img-right,
+.staff-img p {
+    text-wrap: wrap;
+}
+
+.staff-page-hr {
+    width: 100%;
+    margin: 2rem 0;
+}
+
+.slider-component img,
+.product-grid .grid__item img {
+    object-fit: contain;
+}
