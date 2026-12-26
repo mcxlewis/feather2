@@ -21,7 +21,8 @@
               <a
                 href="{{ link.url }}"
                 class="link link--text"
-                onclick="event.stopPropagation();"
+                onclick="event.stopPropagation();
+                window.location.href = this.href;"
               >
                 <span
                   {%- if link.child_active %}
