@@ -79,7 +79,7 @@
             "heading": "Feeding Instructions",
             "icon": "serving_dish",
             "content": "{{ product.metafields.custom.feeding_instructions | metafield_tag }}",
-            "page": ""
+            "page": "source-plus-chart"
           }
         },
         "collapsible_tab_pj9tw4": {
