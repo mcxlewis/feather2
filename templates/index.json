@@ -549,8 +549,8 @@
         "column_mbqWxx": {
           "type": "column",
           "settings": {
-            "title": "{{ metaobjects.reviews_and_testimonials_by_customers[\"nuggets-kitk-fl\"].review_title.value }}",
-            "text": "<p></p>{{ metaobjects.reviews_and_testimonials_by_customers[\"nuggets-kitk-fl\"].testimonial | metafield_tag }}<p>-KitK, FL</p>",
+            "title": "{{ metaobjects.reviews_and_testimonials[\"nuggets-kitk\"].title.value }}",
+            "text": "<p>{{ metaobjects.reviews_and_testimonials[\"nuggets-kitk\"].body3.value }}</p><p>–{{ metaobjects.reviews_and_testimonials[\"nuggets-kitk\"].name_location.value }}</p>",
             "link_label": "",
             "link": ""
           }
@@ -558,8 +558,8 @@
         "column_VRDwmC": {
           "type": "column",
           "settings": {
-            "title": "{{ metaobjects.reviews_and_testimonials_by_customers.ruralgal.review_title.value }}",
-            "text": "<p></p>{{ metaobjects.reviews_and_testimonials_by_customers.ruralgal.testimonial | metafield_tag }}<p>-ruralgal</p>",
+            "title": "{{ metaobjects.reviews_and_testimonials.ruralgal2.title.value }}",
+            "text": "<p>{{ metaobjects.reviews_and_testimonials.ruralgal2.body3.value }}</p><p>–{{ metaobjects.reviews_and_testimonials.ruralgal2.name_location.value }}</p>",
             "link_label": "",
             "link": ""
           }
@@ -567,8 +567,8 @@
         "column_336NTV": {
           "type": "column",
           "settings": {
-            "title": "{{ metaobjects.reviews_and_testimonials_by_customers[\"nugget-m-oh\"].review_title.value }}",
-            "text": "<p></p>{{ metaobjects.reviews_and_testimonials_by_customers[\"nugget-m-oh\"].testimonial | metafield_tag }}<p>-M, OH</p>",
+            "title": "{{ metaobjects.reviews_and_testimonials[\"nugget-moh\"].title.value }}",
+            "text": "<p>{{ metaobjects.reviews_and_testimonials[\"nugget-moh\"].body3.value }}</p><p>–{{ metaobjects.reviews_and_testimonials[\"nugget-moh\"].name_location.value }}</p>",
             "link_label": "",
             "link": ""
           }
@@ -576,8 +576,8 @@
         "column_ntACDd": {
           "type": "column",
           "settings": {
-            "title": "{{ metaobjects.reviews_and_testimonials_by_customers[\"hf-peggy\"].review_title.value }}",
-            "text": "{{ metaobjects.reviews_and_testimonials_by_customers[\"hf-peggy\"].testimonial | metafield_tag }}<p>-Peggy, IN</p>",
+            "title": "{{ metaobjects.reviews_and_testimonials[\"hf-peggyin\"].title.value }}",
+            "text": "<p>{{ metaobjects.reviews_and_testimonials[\"hf-peggyin\"].body3.value }}</p><p>–{{ metaobjects.reviews_and_testimonials[\"hf-peggyin\"].name_location.value }}</p>",
             "link_label": "",
             "link": ""
           }
@@ -682,6 +682,16 @@
       "settings": {
         "include_margins": true
       }
+    },
+    "custom_liquid_KmX3jr": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
@@ -701,6 +711,7 @@
     "rich_text_9DL7LM",
     "multicolumn_Tz76Y4",
     "multicolumn_iVBxyF",
-    "173838130844ba4813"
+    "173838130844ba4813",
+    "custom_liquid_KmX3jr"
   ]
 }
