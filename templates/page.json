@@ -25,7 +25,7 @@
       "type": "custom-liquid",
       "name": "t:sections.custom-liquid.presets.name",
       "settings": {
-        "custom_liquid": "<div style=\"display: flex; justify-content: center;\">\n  <iframe src=\"https://www.facebook.com/reel/1499503024761072\" width=\"267\" height=\"476\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\"></iframe>\n</div>",
+        "custom_liquid": "<div style=\"display: flex; justify-content: center;\">\n  <iframe src=\"https://www.facebook.com/plugins/video.php?href=https%3A%2F%https://facebook.com%2Freel%2F1499503024761072&show_text=false&width=267\" width=\"267\" height=\"476\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\"></iframe>\n</div>",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
