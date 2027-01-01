@@ -47,9 +47,9 @@
         "buttons_cNGBcm"
       ],
       "settings": {
-        "image": "shopify://shop_images/image_15.jpg",
+        "image": "shopify://shop_images/Layered_ASCO-SPECIES_copy3.jpg",
         "image_overlay_opacity": 0,
-        "image_height": "adapt",
+        "image_height": "small",
         "image_behavior": "none",
         "desktop_content_position": "bottom-center",
         "desktop_content_alignment": "left",
